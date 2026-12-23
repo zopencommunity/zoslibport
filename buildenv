@@ -93,7 +93,7 @@ zopen_post_install()
   rm -f libzoslib-supp.a
   for l in ${libs}
   do
-    cp -B "//'$sceelib($l)'" $l
+    /bin/cp -B "//'$sceelib($l)'" $l
     cat side_deck_magic.x $l >$l.x
     ar r $install_dir/lib/libzoslib-supp.a $l.x
     rm $l $l.x
